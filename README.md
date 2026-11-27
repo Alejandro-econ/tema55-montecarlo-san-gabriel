@@ -35,7 +35,7 @@ Calcula la **distribución del VAN** de la mina de oro San Gabriel (Buenaventura
 También se puede ejecutar todo con el cuaderno `ejecutar_en_colab.ipynb`.
 
 ## 4. Versiones
-- Python: 3.13.16
+- Python: 3.13.18
 - Librerías: ver `requirements.txt`, generado con las versiones exactas usadas: requests==2.32.4, pandas==2.2.3, numpy==2.1.3, yfinance==0.2.66, pdfplumber==0.11.10, statsmodels==0.15.0, scipy==1.16.3, matplotlib==3.10.0, openpyxl==3.1.5, python-dotenv==1.2.3
 
 ## 5. Verificación

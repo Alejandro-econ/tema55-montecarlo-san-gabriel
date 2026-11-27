@@ -73,3 +73,7 @@
 2026-10-17 08:46:43 (Lima) | 04_analisis | Validación: VAN modelo 205.3 vs oficial 191.0 US$ mm
 2026-10-17 08:46:43 (Lima) | 04_analisis | Monte Carlo: 10000 simulaciones por escenario, semilla 531, bloques de 21 días, P0 mercado = 4,437.38 US$/oz, TC0 = 3.3629
 2026-10-17 08:46:50 (Lima) | 04_analisis | Tablas: 10 | Figuras: 7 (PNG 300 dpi + PDF) | Cointegración oro-demanda: False
+2026-11-27 11:44:15 (Lima) | 04_analisis | Base: 5221 días, de 2004-11-18 a 2026-08-31; demanda medida con 'gld_monto_musd'
+2026-11-27 11:44:22 (Lima) | 04_analisis | Validación: VAN modelo 205.3 vs oficial 191.0 US$ mm
+2026-11-27 11:44:23 (Lima) | 04_analisis | Monte Carlo: 10000 simulaciones por escenario, semilla 531, bloques de 21 días, P0 mercado = 4,437.38 US$/oz, TC0 = 3.3629
+2026-11-27 11:44:53 (Lima) | 04_analisis | Tablas: 12 | Figuras: 11 (PNG 300 dpi + PDF) | Cointegración oro-demanda: False
